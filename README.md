@@ -9,4 +9,8 @@ To install a mod by hand, copy its folder from `mods/` to `sd:/elsa/mods/` and r
 1. Make it with the packer of ELSA and put the folder in `mods/`. The folder name is the id of the mod: small letters, numbers, `.` and `-`.
 2. Run `python -I tools/make_store.py FOLDER_OF_THIS_REPOSITORY` from ELSA. It writes `store.ini`, the list that the game reads.
 
+Mods of this repository are published under the name `JediSolar1` (`author = JediSolar1`, id `jedisolar1.name-of-the-mod`).
+
+Test every outfit with a Mii, and look at the player icon and the character again after a restart of the game. If the game shows its default girl instead, the saved Mii data was damaged. ELSA 0.1.0 did that, so use 0.1.1 or later, and choose the Mii once more under Customize > Body. A mod with a code patch must follow [this guide](https://github.com/JediSolar1/sports-decomp/blob/main/modding/OUTFITS.md#saving-a-look-without-damaging-the-mii).
+
 Do not upload files, models or textures taken from the game.
