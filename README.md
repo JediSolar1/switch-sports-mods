@@ -8,6 +8,8 @@ To install a mod by hand, copy its folder from `mods/` to `sd:/elsa/mods/` and r
 
 **Test Controls** is for people who make mods: a Pro Controller counts as a pair of Joy-Con, and a PC or an AI can play. How to use it: [ELSA, Play from a PC](https://github.com/JediSolar1/elsa-modloader#play-from-a-pc-for-testing). It needs ELSA 0.1.3 or later.
 
+**Hats, Glasses and Masks for Miis** needs ELSA 0.2.0 or later. An older ELSA shows "Failed". It holds only calculated sizes and positions, no files of the game.
+
 ## Add a mod
 
 1. Make it with the packer of ELSA and put the folder in `mods/`. The folder name is the id of the mod: small letters, numbers, `.` and `-`.
