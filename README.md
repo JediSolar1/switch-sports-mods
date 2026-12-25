@@ -10,6 +10,8 @@ To install a mod by hand, copy its folder from `mods/` to `sd:/elsa/mods/` and r
 
 **Hats, Glasses and Masks for Miis** needs ELSA 0.2.0 or later. An older ELSA shows "Failed". It holds only calculated sizes and positions, no files of the game.
 
+**Tiny Ball** needs ELSA 0.2.0 or later. Choose it under Customize > Custom Items > Tennis Balls. With ELSA 0.2.0 the game draws its grey disc around the flying ball. A later version of ELSA will hide it.
+
 ## Add a mod
 
 1. Make it with the packer of ELSA and put the folder in `mods/`. The folder name is the id of the mod: small letters, numbers, `.` and `-`.
