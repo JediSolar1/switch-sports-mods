@@ -10,7 +10,17 @@ To install a mod by hand, copy its folder from `mods/` to `sd:/elsa/mods/` and r
 
 **Hats, Glasses and Masks for Miis** needs ELSA 0.2.0 or later. An older ELSA shows "Failed". It holds only calculated sizes and positions, no files of the game.
 
-**Tiny Ball** needs ELSA 0.2.0 or later. Choose it under Customize > Custom Items > Tennis Balls. With ELSA 0.2.0 the game draws its grey disc around the flying ball. A later version of ELSA will hide it.
+**Tiny Ball** needs ELSA 0.2.0 or later. Choose it under Customize > Custom Items > Tennis Balls. With ELSA 0.2.0 the game draws its grey disc around the flying ball, ELSA 0.3.0 hides it.
+
+**Fireball** needs ELSA 0.2.0 or later. Choose it in the same place.
+
+**Super Speed Tennis** needs ELSA 0.3.0 or later. Press X in the Match Settings of tennis. It starts switched to Off.
+
+**CPU Miis** needs ELSA 0.3.0 or later. Press Y in the Match Settings of tennis. Your Miis are only read, never changed.
+
+**Ned Antlers** needs ELSA 0.3.0 or later. Choose them under Customize > Custom Items > Tennis Rackets.
+
+ELSA 0.2.0 shows "Failed" for the three mods that need 0.3.0. Update ELSA first: its card is in the Store tab too.
 
 ## Add a mod
 
